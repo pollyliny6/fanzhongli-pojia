@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pollyliny6.github.io/fanzhongli-pojia/sitemap.xml
