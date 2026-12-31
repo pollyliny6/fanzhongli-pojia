@@ -2,64 +2,47 @@
   <a href="https://pollyliny6.github.io/fanzhongli-pojia/"><img src="docs/assets/banner.svg" alt="反重力破甲" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://pollyliny6.github.io/fanzhongli-pojia/"><b>⬆ 使用文档 · Docs</b></a></p>
+# fanzhongli-pojia · 反重力破甲全套
 
-<div align="center">
+> 提示词 · 规则技能 · IDE 等长补丁 · 模型后端改道
 
-# fanzhongli-pojia — 反重力破甲（Antigravity 破甲全套）
+[![docs](https://img.shields.io/badge/docs-online-0969da?style=flat-square)](https://pollyliny6.github.io/fanzhongli-pojia/)
+[![license](https://img.shields.io/badge/license-LICENSE-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-fanzhongli--pojia-0f766e?style=flat-square)](https://github.com/pollyliny6/fanzhongli-pojia)
 
-**提示词 + 规则技能 + IDE 等长补丁 + 模型后端改道 + 一键安装 / 回滚**
+## 它是什么
 
-[![License](https://img.shields.io/badge/license-LICENSE-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-fanzhongli--pojia-7c3aed?style=flat-square)](https://github.com/pollyliny6/fanzhongli-pojia)
+fanzhongli-pojia 覆盖 Antigravity 破甲的四个面：提示词、规则技能、IDE 等长补丁（不改文件长度）、模型后端改道；bin/agarmor.mjs 用一条 CLI 管安装 / 状态 / 校验。
 
-</div>
+## 为什么用它
 
----
+1. 四层能力一次装齐
+2. 等长补丁不改文件长度
+3. 后端改道可选
+4. CLI 有 status / verify
 
-> 关键词：反重力破甲 · fanzhongli-pojia
-
-## 简介
-
-fanzhongli-pojia 是 **Antigravity 的反重力破甲套件**：提示词、规则技能、IDE 等长补丁、模型后端改道，附带 `bin/agarmor.mjs` CLI（install / status / verify）与 Windows / Linux / macOS 三端安装脚本。
-
-## 亮点
-
-- 提示词 + 规则技能
-- IDE 等长补丁（不改长度）
-- 模型后端改道 + 代理脚本
-- bin/agarmor.mjs install / status / verify
-
-## 快速开始
+## 安装
 
 ```bash
-git clone https://github.com/yyexee/fanzhongli-pojia
+git clone https://github.com/pollyliny6/fanzhongli-pojia
 cd fanzhongli-pojia
 node bin/agarmor.mjs install --zero-patch --apply
-node bin/agarmor.mjs status
+node bin/agarmor.mjs verify
 ```
 
-## 目录
+## 项目结构
 
-| 路径 | 作用 |
-|---|---|
-| `src/` | 核心源码 |
-| `assets/ · docs/` | 素材与文档 |
-| `profiles/` | 配置档 |
-| `bin/` | agarmor CLI |
-| `install*.sh · install*.cmd` | 各平台安装脚本 |
+- `src/` — 核心源码
+- `bin/` — CLI
+- `profiles/` — 配置档
+- `docs/ · assets/` — 文档与素材
+- `install*` — 各平台安装脚本
 
-## 常见问题
+## 问答
 
-**反重力破甲 是什么？**
+- **反重力破甲 包含哪些层？** — 提示词、规则技能、IDE 等长补丁、后端改道。
+- **怎么自检？** — node bin/agarmor.mjs verify。
 
-Antigravity 的破甲全套：提示词 + 规则技能 + IDE 等长补丁 + 后端改道。
+## 许可证
 
-**怎么验证？**
-
-`node bin/agarmor.mjs verify`。
-
-
-## 许可
-
-原仓库许可见 LICENSE，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+原仓库许可见 LICENSE — 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
