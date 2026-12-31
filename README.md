@@ -10,8 +10,8 @@
 
 **提示词 + 规则技能 + IDE 等长补丁 + 模型后端改道 + 一键安装 / 回滚**
 
-[![License](https://img.shields.io/badge/license-LICENSE-blue-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-fanzhongli-pojia-7c3aed?style=flat-square)](https://github.com/pollyliny6/fanzhongli-pojia)
+[![License](https://img.shields.io/badge/license-LICENSE-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-fanzhongli--pojia-7c3aed?style=flat-square)](https://github.com/pollyliny6/fanzhongli-pojia)
 
 </div>
 
